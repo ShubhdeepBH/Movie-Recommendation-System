@@ -11,7 +11,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 class Settings(BaseSettings):
     app_name: str = "Movie Recommender API"
     tmdb_api_key: str = ""
-    cors_origins: List[str] = ["http://localhost:3000", "http://127.0.0.1:3000","https://movie-recommendation-system-flax-eta.vercel.app/"]
+    cors_origins: List[str] = ["http://localhost:3000", "http://127.0.0.1:3000","https://movie-recommendation-system-flax-eta.vercel.app"]
     movies_pickle_path: Path = PROJECT_ROOT / "backend" / "movies_dict.pkl"
 
     similarity_pickle_path: Path = PROJECT_ROOT / "backend" / "similarity.pkl"

@@ -1,0 +1,9 @@
+.venv/
+backend/.venv/
+node_modules/
+frontend/node_modules/
+*.pkl
+.env
+.next/
+__pycache__/
+frontend/.npm-cache/
